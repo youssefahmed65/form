@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>اختبار الإشراف - يوسف</title>
+    <style>
+        * { box-sizing: border-box; transition: 0.3s; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 15px; }
+        .container { max-width: 550px; margin: auto; background: #1e293b; padding: 25px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); border: 1px solid #334155; }
+        .header { text-align: center; margin-bottom: 20px; border-bottom: 1px solid #334155; padding-bottom: 15px; }
+        .header h1 { color: #38bdf8; font-size: 24px; margin: 0; }
+        .badge { background: #38bdf8; color: #0f172a; padding: 5px 15px; border-radius: 50px; font-weight: bold; font-size: 12px; margin-top: 10px; display: inline-block; }
+        .q-card { background: #334155; padding: 18px; border-radius: 15px; margin-bottom: 15px; border: 1px solid #475569; }
+        label { display: block; margin-bottom: 10px; font-weight: 500; color: #e2e8f0; font-size: 15px; line-height: 1.4; }
+        input, textarea, select { width: 100%; padding: 12px; background: #0f172a; border: 1px solid #475569; border-radius: 10px; color: white; outline: none; }
+        input:required:invalid, textarea:required:invalid { border-right: 5px solid #ef4444; }
+        input:required:valid, textarea:required:valid { border-right: 5px solid #25d366; }
+        .radio-box { background: #1e293b; padding: 10px; border-radius: 8px; margin: 5px 0; cursor: pointer; display: flex; align-items: center; gap: 10px; }
+        .send-link { display: block; width: 100%; background: #25d366; color: white; border: none; padding: 18px; border-radius: 15px; font-size: 20px; font-weight: bold; cursor: pointer; text-decoration: none; text-align: center; margin-top: 10px; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.2); }
+    </style>
+</head>
+<body>
+
+<div id="quizApp" class="container">
+    <div class="header">
+        <h1>🛡️ اختبار رتبة المشرف تحت اشراف (يوسف)</h1>
+        <div class="badge">التقديم متاح لجميع أعضاء الجروب <br> سيتم قبول واحد فقط</div>
+    </div>
+
+    <form id="f">
+        <!-- الـ 25 سؤالاً كاملة كما هي -->
+        <div class="q-card"><label>1. اسمك المستعار في الجروب؟</label><input type="text" id="ans1" required></div>
+        <div class="q-card"><label>2. لو عضو شتم بالاهل، ايه رد فعلك الفوري؟</label><textarea id="ans2" rows="2" required></textarea></div>
+        <div class="q-card"><label>3. هل يحق للأدمن الشتيمة إذا تم استفزازه؟</label>
+            <label class="radio-box"><input type="radio" name="ans3" value="نعم" required>نعم</label>
+            <label class="radio-box"><input type="radio" name="ans3" value="لا" required>لا</label>
+        </div>
+        <div class="q-card"><label>4. خناقة كبيرة بدأت ويوسف مش موجود ايه اول خطوة؟</label><textarea id="ans4" rows="2" required></textarea></div>
+        <div class="q-card"><label>5. عضو يقوم بعمل "سبام"؟</label>
+            <select id="ans5" required><option value="">اختر إجابة...</option><option value="كتم">كتم</option><option value="طرد">طرد</option></select>
+        </div>
+        <div class="q-card"><label>6. لو أدمن زميل ظلم عضو؟</label><input type="text" id="ans6" required></div>
+        <div class="q-card"><label>7. لو أعز أصدقائك غلطان؟</label>
+            <label class="radio-box"><input type="radio" name="ans7" value="هتحيز له" required>هتحيز له</label>
+            <label class="radio-box"><input type="radio" name="ans7" value="هعامله زي الباقي" required>هعامله زي الباقي</label>
+        </div>
+        <div class="q-card"><label>8. التصرف مع عضو يزعج الكل؟</label><input type="text" id="ans8" required></div>
+        <div class="q-card"><label>9. متى يكون الطرد النهائي ضرورياً؟</label><textarea id="ans9" required></textarea></div>
+        <div class="q-card"><label>10. هل يمكن مراقبة الجروب ساعة يومياً؟</label><select id="ans10" required><option value="">اختر...</option><option value="نعم">نعم</option><option value="لا">لا</option></select></div>
+        <div class="q-card"><label>11. لو عضو طلب واسطة ليكون أدمن؟</label><input type="text" id="ans11" required></div>
+        <div class="q-card"><label>12. إيه أكتر حاجة بتكرهها في المشرفين؟</label><textarea id="ans12" required></textarea></div>
+        <div class="q-card"><label>13. تقييم هدوء أعصابك من 10؟</label><input type="text" id="ans13" placeholder="/10" required></div>
+        <div class="q-card"><label>14. هل ستحترم قرارات يوسف؟</label><select id="ans14" required><option value="">اختر...</option><option value="نعم">نعم</option><option value="لا">لا</option></select></div>
+        <div class="q-card"><label>15. لو الجروب مات كيف ستحييه؟</label><textarea id="ans15" required></textarea></div>
+        <div class="q-card"><label>16. الفرق بين الديمقراطي والديكتاتوري؟</label><input type="text" id="ans16" required></div>
+        <div class="q-card"><label>17. هل تقبل النقد من الأعضاء الصغار؟</label><select id="ans17" required><option value="">اختر...</option><option value="نعم">نعم</option><option value="لا">لا</option></select></div>
+        <div class="q-card"><label>18. كيف تتصرف مع من يطلبون ادمن بدون حق؟</label><textarea id="ans18" required></textarea></div>
+        <div class="q-card"><label>19. لو تم شتم يوسف في غيابه؟</label><input type="text" id="ans19" required></div>
+        <div class="q-card"><label>20. هل ستطلب مساعدة يوسف في كل قرار؟</label><select id="ans20" required><option value="">اختر...</option><option value="لا">لا</option><option value="نعم">نعم</option></select></div>
+        <div class="q-card"><label>21. لو عضو هزر هزار ثقيل؟</label><input type="text" id="ans21" required></div>
+        <div class="q-card"><label>22. تري انك قائد أم منفذ؟</label><input type="text" id="ans22" required></div>
+        <div class="q-card"><label>23. هدفك من الرتبة؟</label><textarea id="ans23" required></textarea></div>
+        <div class="q-card"><label>24. حسن الادارة أم الهيبة؟</label><input type="text" id="ans24" required></div>
+        <div class="q-card"><label>25. كلمة أخيرة ليوسف؟</label><textarea id="ans25" required></textarea></div>
+
+        <a href="javascript:void(0)" class="send-link" onclick="validateAndSend()">إرسال الإجابات ليوسف 🚀</a>
+             <p>تعليمات قبل الارسال سيتم تحويلك للوتساب يجب عليك اختيار ارسال الرساله ليوسف "انا"</p>
+    </form>
+</div>
+
+<script>
+    const PHONE = "201228905645";
+
+    function validateAndSend() {
+        const form = document.getElementById('f');
+        if (!form.checkValidity()) {
+            alert("يا بطل، لازم تجاوب على كل الـ 25 سؤال عشان تثبت إنك تستحق الرتبة! ⚠️");
+            return;
+        }
+
+        let name = document.getElementById('ans1').value;
+        let msg = `*🛡️ اختبار مشرف جديد*\n👤 *الاسم:* ${name}\n━━━━━━━━━━━━━━\n` +
+                  `*س2:* ${document.getElementById('ans2').value}\n` +
+                  `*س25:* ${document.getElementById('ans25').value}\n━━━━━━━━━━━━━━`;
+
+        let finalURL = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
+        
+        window.location.href = finalURL;
+    }
+</script>
+
+</body>
+</html>
